@@ -1,0 +1,8 @@
+# Fuzzy kiwi: the scene folder is data/fuzzy/kiwi; give --dst.
+src: data/fuzzy/kiwi
+colmap_dir: data/fuzzy/kiwi
+scene_type: fuzzy
+images: images_4_masked
+noloss_masks: calibration_exclude_masks
+mcmc_cap_max: 500000
+dbs_noise_scale: 0.0

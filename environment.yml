@@ -1,0 +1,32 @@
+# Conda environment of Spaghetti Splatting (Beta kernel): conda env create -f environment.yml
+name: spaghetti-beta
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - cuda-version=12.6
+  - cuda-nvcc
+  - cuda-cudart-dev
+  - cuda-cccl
+  - libcublas-dev
+  - libcusparse-dev
+  - libcusolver-dev
+  - gxx=12.4
+  - ninja
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.4.0
+      - torchvision==0.19.0
+      - numpy==2.4.2
+      - scipy==1.17.0
+      - PyYAML==6.0.3
+      - tqdm==4.67.3
+      - Pillow==12.1.1
+      - plyfile==1.1.3
+      - lpips==0.1.4
+      - simple-parsing==0.1.8
+      - warp-lang==1.9.1
+      - open3d==0.19.0
+      - scikit-image==0.25.2
+      - pycolmap==4.0.2

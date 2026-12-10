@@ -1,0 +1,4 @@
+# Shelly woolly: the scene folder is data/shelly/woolly; give --dst.
+src: data/shelly/woolly
+scene_type: blender
+mcmc_cap_max: 500000

@@ -1,0 +1,3 @@
+[submodule "submodules/spaghetti-rasterizer"]
+	path = submodules/spaghetti-rasterizer
+	url = https://github.com/theialab/spaghetti-rasterizer.git

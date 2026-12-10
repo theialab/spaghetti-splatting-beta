@@ -1,0 +1,8 @@
+# Mip-NeRF 360 room: the scene folder is data/mipnerf360/room; give --dst.
+src: data/mipnerf360/room
+colmap_dir: data/mipnerf360/room
+scene_type: indoors
+images: images_2
+mcmc_opacity_reg: 0.02
+mcmc_midpoint_split: 'off'
+beta_extent: alpha_cut

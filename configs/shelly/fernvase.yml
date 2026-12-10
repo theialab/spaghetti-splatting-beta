@@ -1,0 +1,4 @@
+# Shelly fernvase: the scene folder is data/shelly/fernvase; give --dst.
+src: data/shelly/fernvase
+scene_type: blender
+mcmc_cap_max: 500000

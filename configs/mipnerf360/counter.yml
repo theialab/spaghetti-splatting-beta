@@ -1,0 +1,8 @@
+# Mip-NeRF 360 counter: the scene folder is data/mipnerf360/counter; give --dst.
+src: data/mipnerf360/counter
+colmap_dir: data/mipnerf360/counter
+scene_type: indoors
+images: images_2
+mcmc_opacity_reg: 0.02
+mcmc_midpoint_split: 'off'
+beta_extent: alpha_cut

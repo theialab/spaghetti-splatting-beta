@@ -1,0 +1,10 @@
+src: data/hair/yuksel_wcurly
+scene_type: blender
+start_point_count: 50000
+turning_angle_loss: "on"
+direction_loss: "on"
+head_projection: "on"
+lambda_turning_angle: 0.002
+lambda_direction: 0.005
+lambda_distance: 10.0
+lambda_coverage: 10.0

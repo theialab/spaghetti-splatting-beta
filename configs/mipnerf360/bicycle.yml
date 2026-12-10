@@ -1,0 +1,13 @@
+# Mip-NeRF 360 bicycle: the scene folder is data/mipnerf360/bicycle; give --dst.
+src: data/mipnerf360/bicycle
+colmap_dir: data/mipnerf360/bicycle
+scene_type: outdoors
+images: images_4
+iterations: 20000
+mcmc_end: 15000
+geo_freeze_start: 17001
+mcmc_cap_max: 6000000
+mcmc_opacity_reg: 0.02
+mcmc_midpoint_split: 'off'
+polyline_merge_start: 15000
+beta_extent: alpha_cut

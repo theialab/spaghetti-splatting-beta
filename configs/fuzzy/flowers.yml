@@ -1,0 +1,8 @@
+# Fuzzy flowers: the scene folder is data/fuzzy/flowers; give --dst.
+src: data/fuzzy/flowers
+colmap_dir: data/fuzzy/flowers
+scene_type: fuzzy
+images: images_4_masked
+noloss_masks: calibration_exclude_masks
+mcmc_cap_max: 500000
+dbs_noise_scale: 0.0

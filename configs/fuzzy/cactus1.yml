@@ -1,0 +1,8 @@
+# Fuzzy cactus1: the scene folder is data/fuzzy/cactus1; give --dst.
+src: data/fuzzy/cactus1
+colmap_dir: data/fuzzy/cactus1
+scene_type: fuzzy
+images: images_4_masked
+noloss_masks: calibration_exclude_masks
+mcmc_cap_max: 500000
+dbs_noise_scale: 0.0

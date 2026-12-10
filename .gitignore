@@ -1,0 +1,11 @@
+# Build outputs of the CUDA extensions
+build/
+*.egg-info/
+*.so
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Derived files of the hair scenes (train_hair.py)
+cache/

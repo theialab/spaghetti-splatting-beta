@@ -1,0 +1,4 @@
+# Shelly pug: the scene folder is data/shelly/pug; give --dst.
+src: data/shelly/pug
+scene_type: blender
+mcmc_cap_max: 500000
